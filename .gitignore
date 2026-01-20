@@ -1,0 +1,21 @@
+# OS / editor
+.DS_Store
+
+# Environment
+.env
+
+# Python
+__pycache__/
+*.pyc
+
+# Virtual envs
+venv/
+api/venv/
+
+# Data / storage
+api/market.db
+qdrant_data/
+redis_data/
+
+# RQ / logs
+*.log
